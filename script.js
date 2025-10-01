@@ -1,15 +1,3 @@
-function login() {
-  const user = document.getElementById("username").value;
-  const pass = document.getElementById("password").value;
-
-  if (user === "student" && pass === "math123") {
-    document.getElementById("login-screen").style.display = "none";
-    document.getElementById("game").style.display = "block";
-  } else {
-    document.getElementById("login-message").innerText = "Wrong username or password!";
-  }
-}
-
 function startLevel(level) {
   const levelDiv = document.getElementById("level");
   if (level === 1) {
@@ -29,3 +17,4 @@ function checkAnswer(ans) {
     alert("Oops! Try again.");
   }
 }
+
