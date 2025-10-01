@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Math Adventure Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="login-screen">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="login-message"></p>
+  </div>
+
+  <div id="game" style="display:none;">
+    <h1>Welcome to Math Adventure!</h1>
+    <button onclick="startLevel(1)">Start Level 1</button>
+    <div id="level"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
